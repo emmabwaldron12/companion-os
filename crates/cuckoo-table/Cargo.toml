@@ -1,0 +1,11 @@
+[package]
+name = "cuckoo-table"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+siphasher = { workspace = true }
+rand = { workspace = true }
+
+[dev-dependencies]
+rand = { workspace = true }

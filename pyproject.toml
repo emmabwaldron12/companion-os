@@ -1,0 +1,35 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "companion-embed"
+version = "0.1.0"
+description = "Collisionless embedding table with cuckoo hashing for companion AI memory"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-benchmark",
+    "hypothesis",
+    "mypy",
+    "ruff",
+]
+
+[tool.maturin]
+manifest-path = "crates/companion-embed-py/Cargo.toml"
+python-source = "python"
+module-name = "companion_embed._native"
+features = ["pyo3/extension-module"]
+
+[tool.pytest.ini_options]
+testpaths = ["python/tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100

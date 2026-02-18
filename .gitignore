@@ -1,0 +1,134 @@
+# ========================
+# Rust
+# ========================
+/target/
+**/target/
+**/*.rs.bk
+Cargo.lock
+
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.*
+.env.local
+.env.development
+.env.staging
+.env.production
+!.env.example
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+service-account*.json
+secrets.yaml
+secrets.yml
+*.secret
+
+# ========================
+# API Keys & Tokens
+# ========================
+.api_keys
+.tokens
+**/api_key*
+**/secret_key*
+oauth-*.json
+token.json
+gcloud-service-key.json
+
+# ========================
+# Node.js
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+.eggs/
+*.egg
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# ========================
+# IDE & Editor
+# ========================
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+._*
+
+# ========================
+# Logs & Databases
+# ========================
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+dump.rdb
+
+# ========================
+# Docker
+# ========================
+.docker/
+docker-compose.override.yml
+
+# ========================
+# Coverage & Testing
+# ========================
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+.coverage.*
+
+# ========================
+# Terraform / IaC
+# ========================
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars

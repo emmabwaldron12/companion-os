@@ -1,0 +1,9 @@
+[package]
+name = "embedding-table"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cuckoo-table = { workspace = true }
+count-min-sketch = { workspace = true }
+rand = { workspace = true }
