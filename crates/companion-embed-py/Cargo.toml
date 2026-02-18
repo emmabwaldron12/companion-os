@@ -1,0 +1,14 @@
+[package]
+name = "companion-embed-py"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+embedding-table = { workspace = true }
+count-min-sketch = { workspace = true }
+pyo3 = { workspace = true }
+numpy = { workspace = true }

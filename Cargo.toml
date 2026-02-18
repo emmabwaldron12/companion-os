@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/cuckoo-table",
+    "crates/count-min-sketch",
+    "crates/embedding-table",
+    "crates/companion-embed-py",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/emmabwaldron12/companion-os"
+
+[workspace.dependencies]
+# Internal crates
+cuckoo-table = { path = "crates/cuckoo-table" }
+count-min-sketch = { path = "crates/count-min-sketch" }
+embedding-table = { path = "crates/embedding-table" }
+
+# External
+pyo3 = { version = "0.23", features = ["extension-module"] }
+numpy = "0.23"
+rand = { version = "0.8", features = ["small_rng"] }
+siphasher = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
